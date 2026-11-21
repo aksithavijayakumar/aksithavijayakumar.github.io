@@ -1,0 +1,92 @@
+html, body{
+margin: 0;
+padding: 0;
+min-height: 100vh;
+background-image: url(gradient-blue.avif);
+background-position: center center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
+
+}
+
+#title{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(68, 20, 99);
+     text-align: center;
+        
+}
+
+.body {
+    background-color: rgb(9, 93, 178);
+}
+
+.top-part {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.image-linked div {
+  background-color: transparent;
+  margin: 10px;
+  font-size: 30px;
+  padding-top: 30px;
+
+}
+
+
+.about-me {
+    border: 2px; padding: 15px; border-radius: 5px; max-width: 600px;
+    text-align: left;
+    position: absolute;
+    right: 100px;
+    color: rgb(2, 2, 72);
+
+
+}
+
+.middle-part {
+  margin: 10px;
+  width: 250px;
+  
+
+}
+
+.middle-part img {
+  width: 500px;
+  height: auto;
+  border-radius: 0;
+  margin-left: 200px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 40px 0 0;
+
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+
+}
+
+
+
+.navbar a:hover {
+  background-color: transparent;
+  color: rgb(255, 255, 255);
+}
+
+.navbar-right {
+  float: right;
+}
