@@ -2,7 +2,7 @@ html, body{
 margin: 0;
 padding: 0;
 min-height: 100vh;
-background-image: url(gradient-blue.avif);
+background-image: #EFE3C2;
 background-position: center center;
 background-repeat: no-repeat;
 background-attachment: fixed;
@@ -11,14 +11,14 @@ background-size: cover;
 }
 
 #title{
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    color: rgb(68, 20, 99);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #894b31;
      text-align: center;
         
 }
 
 .body {
-    background-color: rgb(9, 93, 178);
+    background-color: transparent;
 }
 
 .top-part {
@@ -38,13 +38,41 @@ background-size: cover;
 
 }
 
+.Quote-1 { background-color:rgba(137, 75, 49, 0.25);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #894b31;
+    font-size:larger;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 75px;
+}
+
+.about-me-header { 
+  border: 2px; 
+  padding: 15px; 
+  border-radius: 5px; 
+  max-width: 700px;
+    text-align: left;
+    color: #894b31;
+    position: relative;
+    margin-top: 60px;
+    margin-left: 650px;
+
+  }
 
 .about-me {
-    border: 2px; padding: 15px; border-radius: 5px; max-width: 600px;
+    border: 2px; padding: 15px; border-radius: 5px; max-width: 700px;
     text-align: left;
     position: absolute;
     right: 100px;
-    color: rgb(2, 2, 72);
+    color: #A47764;
+    margin-top: 1px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: large;
+  
+   
 
 
 }
@@ -58,12 +86,14 @@ background-size: cover;
 
 .middle-part img {
   width: 500px;
+  border-radius: 8px;
   height: auto;
-  border-radius: 0;
-  margin-left: 200px;
+  margin-left: 150px;
+  margin-top: 23px;
 }
 
 .navbar {
+  background-color: rgba(137, 162, 118, 0.18);
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -80,13 +110,73 @@ background-size: cover;
 
 }
 
+.navbar a {color: #430C0A;
+  text-decoration: none;
+}
 
 
 .navbar a:hover {
   background-color: transparent;
-  color: rgb(255, 255, 255);
+  color: #A47764;
 }
 
 .navbar-right {
   float: right;
+}
+
+
+.Research-Statement {
+  background-color: rgba(137, 75, 49, 0.25);
+  color:#430C0A;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: large;
+  line-height: 1.6;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 40px;
+}
+
+
+.Biotechnology-Header,
+.Behavioral-Biology-Header {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #894b31;
+  font-size: x-large;
+  font-weight: bold;
+  max-width: 850px;
+  margin: 35px auto 10px auto;
+  padding: 0 20px;
+  
+}
+
+.CRISPR, .Behavioral-Biology {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #A47764;
+  font-size: large;
+  line-height: 1.6;
+  max-width: 850px;
+  margin: 0 auto 30px auto;
+  padding: 0 20px;
+}
+
+.CRISPR-image {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 25px auto 10px auto;
+  border-radius: 8px;
+}
+
+.Quote-2 { background-color:rgba(137, 162, 118, 0.18);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #894b31;
+    font-size:larger;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 30px 20px;
+
 }
